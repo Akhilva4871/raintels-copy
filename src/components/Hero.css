@@ -168,8 +168,8 @@
 /* Circle */
 
 .hero-circle {
-    width: 500px;
-    height: 500px;
+    width: 480px;
+    height: 480px;
 
     border: 1px solid #e5e8ed;
     border-radius: 50%;
@@ -219,6 +219,31 @@
     white-space: nowrap;
 }
 
+.hero-card-stats {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.stat-row {
+    width: 100%;
+}
+
+.stat-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    color: #475569;
+}
+
+.stat-label span:last-child {
+    color: #8190a8;
+}
 
 /* Product Engineering */
 
@@ -362,18 +387,22 @@
 
 }
 
-/*Hero Card*/
+/* =========================
+   HERO CARD
+========================= */
 
 .hero-card {
     position: relative;
-    width: 360px;
-    height: 375px;
-    padding: 24px;
+
+    width: 390px;
+    height: 390px;
+
+    padding: 28px;
 
     border: 1px solid #eef0f3;
     border-radius: 28px;
 
-    background: white;
+    background: #ffffff;
 
     box-shadow:
         0 40px 120px -40px rgba(16, 18, 24, 0.45);
@@ -400,29 +429,93 @@
 .hero-card-dots span {
     width: 10px;
     height: 10px;
+
     border-radius: 50%;
-    background: #e5e7eb;
+
+    background: #d9d9d9;
 }
 
 .hero-card-status {
     display: flex;
     align-items: center;
-    gap: 6px;
-    padding: 5px 10px;
+    gap: 7px;
+
+    padding: 7px 13px;
+
     border-radius: 999px;
-    background: #f5f5f5;
+
+    background: #f7f7f7;
+
     color: #64748b;
-    font-size: 11px;
+
+    font-size: 13px;
     font-weight: 500;
 }
 
 .hero-card-status span {
-    width: 6px;
-    height: 6px;
+    width: 7px;
+    height: 7px;
+
     border-radius: 50%;
+
     background: #10b981;
 }
 
+.engineering-icon {
+    width: 60px;
+    height: 60px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 18px;
+
+    background: #171717;
+
+    color: white;
+}
+
+.engineering-icon svg {
+    width: 42px;
+    height: 42px;
+
+    display: block;
+}
+
+/* Engineering Header */
+
+.engineering-header {
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+
+    margin-top: 28px;
+}
+
+.engineering-header p {
+    margin: 0;
+
+    font-size: 20px;
+    line-height: 1.15;
+
+    font-weight: 600;
+
+    color: #111111;
+}
+
+.engineering-header span {
+    display: block;
+
+    margin-top: 4px;
+
+    font-size: 15px;
+
+    color: #64748b;
+}
 
 /* Header */
 
