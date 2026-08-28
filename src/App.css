@@ -1,0 +1,499 @@
+/* Navbar */
+
+.navbar {
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: white;
+}
+
+.navbar-inner {
+  height: 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 20px;
+}
+
+
+/* Logo */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  text-decoration: none;
+  color: #20232a;
+
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.logo-icon {
+  font-size: 28px;
+}
+
+.logo-dot {
+  color: #e4231b;
+}
+
+
+/* Navigation */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-item {
+  position: relative;
+}
+
+.nav-item>a {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  padding: 10px 16px;
+
+  text-decoration: none;
+  color: #4b5563;
+
+  font-size: 16px;
+  font-weight: 500;
+
+  transition: color 0.2s ease;
+}
+
+.nav-item>a:hover {
+  color: #111827;
+}
+
+.arrow {
+  font-size: 16px;
+}
+
+
+/* CTA */
+
+.cta-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 13px 20px;
+
+  border-radius: 30px;
+
+  background: #ed211b;
+  color: white;
+
+  text-decoration: none;
+  font-weight: 600;
+
+  box-shadow: 0 8px 20px rgba(228, 35, 27, 0.25);
+
+  transition: all 0.2s ease;
+}
+
+.cta-button:hover {
+  transform: translateY(-2px);
+  background: #d91d17;
+}
+
+.cta-button span {
+  transition: transform 0.2s ease;
+}
+
+.cta-button:hover span {
+  transform: translateX(4px);
+}
+
+
+/* Mega menu */
+
+.mega-menu {
+  position: fixed;
+  top: 74px;
+  left: 0;
+  width: 100vw;
+  background: white;
+  border-top: 1px solid #eee;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  z-index: 1000;
+  padding: 40px 0;
+}
+
+.mega-menu::before {
+  content: "";
+  position: absolute;
+  top: -15px;
+  left: 0;
+  width: 100%;
+  height: 15px;
+}
+
+.services-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 45px 50px;
+}
+
+.service-item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+
+  padding: 18px 16px;
+  border-radius: 14px;
+
+  text-decoration: none;
+  color: inherit;
+
+  transition: background-color 0.2s ease;
+}
+
+.service-item:hover {
+  background: #f7f7f7;
+}
+
+/* Icon */
+
+.service-icon {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #f7f7f7;
+  border-radius: 10px;
+
+  color: #ef2b24;
+  font-size: 20px;
+}
+
+.service-item:hover .service-icon {
+  background: #ef2b24;
+  color: white;
+}
+
+/* Service title */
+
+.service-item h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.service-item p {
+  margin: 5px 0 0;
+  font-size: 16px;
+  line-height: 1.45;
+  color: #64748b;
+}
+
+
+/* CTA card */
+
+.services-cta {
+  background: linear-gradient(135deg, #421414, #171717);
+  border-radius: 20px;
+  padding: 30px;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 250px;
+}
+
+.services-cta h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.services-cta h2 {
+  margin: 20px 0;
+  font-size: 23px;
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+.services-cta a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.mega-menu-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 30px;
+
+  display: flex;
+  grid-template-columns: 1fr 320px;
+  gap: 32px;
+  align-items: stretch;
+}
+
+/* Mega menu content */
+
+.mega-menu-content {
+  display: grid;
+  grid-template-columns: 1.4fr 2fr;
+
+  gap: 48px;
+
+  padding: 50px;
+}
+
+
+/* Left side */
+
+.mega-intro h3 {
+  margin: 0 0 16px;
+
+  font-size: 18px;
+  color: white;
+}
+
+.mega-intro p {
+  max-width: 280px;
+
+  line-height: 1.6;
+
+  color: #9ca3af;
+}
+
+
+/* Right side */
+
+.mega-columns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 32px;
+}
+
+.mega-columns h3 {
+  margin: 0 0 16px;
+
+  font-size: 14px;
+  color: white;
+}
+
+.mega-columns ul {
+  list-style: none;
+
+  margin: 0;
+  padding: 0;
+}
+
+.mega-columns li {
+  margin-bottom: 12px;
+}
+
+.mega-columns a {
+  color: #6b7280;
+
+  text-decoration: none;
+
+  font-size: 14px;
+
+  transition: color 0.2s ease;
+}
+
+.mega-columns a:hover {
+  color: #111827;
+}
+
+/* Industries Mega Menu */
+
+.industries-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  width: 66.666%;
+}
+
+.industry-title {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.industry-arrow {
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: all 0.2s ease;
+  font-size: 14px;
+}
+
+.service-item:hover .industry-arrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.industries-cta {
+  background: #171717;
+  color: white;
+  border-radius: 16px;
+  padding: 24px;
+  flex: 1;
+}
+
+.industries-cta h4 {
+  margin: 0 0 10px;
+  color: #aaa;
+  font-size: 14px;
+}
+
+.industries-cta h2 {
+  margin: 0 0 24px;
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+.industries-cta a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* =========================
+   Company Mega Menu
+   ========================= */
+
+.company-links {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  width: 66.666%;
+}
+
+.company-item {
+  display: flex;
+  align-items: flex-start;
+  padding: 12px;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.company-item:hover {
+  background: #f5f5f5;
+}
+
+.company-item-title {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 500;
+  color: #171717;
+}
+
+.company-item-title span {
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: all 0.2s ease;
+}
+
+.company-item:hover .company-item-title span {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.company-item p {
+  margin: 2px 0 0;
+  font-size: 14px;
+  color: #737373;
+}
+
+
+/* Right CTA */
+
+.company-cta {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  width: 33.333%;
+  min-height: 180px;
+  padding: 24px;
+  border-radius: 16px;
+  background: #171717;
+  color: white;
+}
+
+.company-glow {
+  pointer-events: none;
+  position: absolute;
+  right: -32px;
+  top: -32px;
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  background: rgba(80, 200, 150, 0.3);
+  filter: blur(32px);
+}
+
+.company-cta-label {
+  position: relative;
+  margin: 0;
+  color: #9ee6c8;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.company-cta-title {
+  position: relative;
+  margin: 8px 0 0;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.company-cta a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  margin-top: 24px;
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.company-cta a:hover {
+  color: white;
+}
+
+.company-cta a span {
+  font-size: 18px;
+}
